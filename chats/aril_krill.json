@@ -1,0 +1,16 @@
+[
+  {
+    "type": "text",
+    "sender": "aril",
+    "recipient": "krill",
+    "data": "NVT9QZi15Rjz31I1qpSlUCfKnCNxEBEZq3ZzAwY4YKeK9fmm5403Rl/T/0lYmck=",
+    "vigenere_key_debug": "as"
+  },
+  {
+    "type": "stegano",
+    "sender": "aril",
+    "recipient": "krill",
+    "data": "temp_stegano\\stego_Merch Fix 2025.png",
+    "text_key_debug": "as"
+  }
+]
